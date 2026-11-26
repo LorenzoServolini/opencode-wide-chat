@@ -28,7 +28,7 @@ The plugin changes only the **Wide** option: the chat uses all the available wid
 
 ## Compatibility
 
-Tested with OpenCode Desktop 2.2.7. The web app is not affected, because it does not load GUI plugins.
+Tested with OpenCode Desktop 2.2.7 to 2.4.2. The web app is not affected, because it does not load GUI plugins.
 
 The plugin relies on the experimental GUI plugin API and on an internal CSS variable, so a future OpenCode release may stop it from working.
 
