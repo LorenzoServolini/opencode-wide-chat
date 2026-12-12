@@ -28,13 +28,13 @@ The plugin changes only the **Wide** option: the chat uses all the available wid
 
 ## Limit the width
 
-Optional. On very wide screens you can cap the chat width. In `opencode.json`, replace `"opencode-wide-chat"` with:
+Optional. On very wide screens you can cap the chat width. In your global `opencode.json` (`~/.config/opencode/`, or run `opencode debug paths` to find the config folder), replace `"opencode-wide-chat"` with:
 
 ```json
 { "package": "opencode-wide-chat", "options": { "maxWidth": 1600 } }
 ```
 
-`maxWidth` is in pixels. Values below 1000 have no effect. Without it, the chat uses the full width.
+`maxWidth` is in pixels. Values below 1000 have no effect. Without it, the chat uses the full width. The change applies right away.
 
 ## Compatibility
 
@@ -55,6 +55,4 @@ opencode plugin remove opencode-wide-chat
 ## Links
 
 - [npm](https://www.npmjs.com/package/opencode-wide-chat)
-- [opencode.im](https://opencode.im/plugin/opencode-wide-chat)
-- [OpenDock](https://www.opendock.net/plugins/opencode-wide-chat/)
 - [Article on dev.to](https://dev.to/lorenzoservolini/how-to-make-opencode-desktop-chat-use-your-full-screen-width-g1l)
