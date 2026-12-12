@@ -21,7 +21,7 @@ function rule(max) {
 function describe() {
   const box = document.createElement("div")
   for (const text of [
-    "In pixels. Leave empty for no limit, or for the value read from opencode.json.",
+    "In pixels. Leave empty for no limit, or for the value set in opencode.json.",
     "Values below 1000 have no effect.",
   ]) {
     const line = document.createElement("div")
