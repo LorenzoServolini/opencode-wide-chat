@@ -38,11 +38,11 @@ Or in your global `opencode.json` (`~/.config/opencode/`, or run `opencode debug
 { "package": "opencode-wide-chat", "options": { "maxWidth": 1600 } }
 ```
 
-Values below 1000 have no effect. If both are set, the value in Settings wins.
+Values below 1000 have no effect. If both are set, the value in Settings wins (Settings does not change `opencode.json`).
 
 ## Compatibility
 
-Tested with OpenCode Desktop 2.2.7 to 2.4.2. The web app is not affected, because it does not load GUI plugins.
+Tested with OpenCode Desktop 2.2.7 to 2.5.1. The web app is not affected, because it does not load GUI plugins.
 
 The plugin relies on the experimental GUI plugin API and on an internal CSS variable, so a future OpenCode release may stop it from working.
 

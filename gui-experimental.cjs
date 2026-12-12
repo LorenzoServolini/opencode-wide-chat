@@ -18,6 +18,19 @@ function rule(max) {
 `
 }
 
+function describe() {
+  const box = document.createElement("div")
+  for (const text of [
+    "In pixels. Leave empty for no limit, or for the value read from opencode.json.",
+    "Values below 1000 have no effect.",
+  ]) {
+    const line = document.createElement("div")
+    line.textContent = text
+    box.appendChild(line)
+  }
+  return box
+}
+
 module.exports = Plugin.define({
   stores: {
     prefs: Store.global(Schema.Struct({ maxWidth: Schema.String }), { maxWidth: "" }),
@@ -49,8 +62,7 @@ module.exports = Plugin.define({
                   return createComponent(ui.SettingsRow, {
                     id: "maxWidth",
                     title: "Maximum chat width",
-                    description:
-                      "In pixels. Leave empty for no limit, or for the value in opencode.json. Values below 1000 have no effect.",
+                    description: describe(),
                     get children() {
                       return createComponent(ui.TextInput, {
                         label: "Maximum chat width",
