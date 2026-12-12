@@ -1,6 +1,6 @@
 # opencode-wide-chat
 
-A simple OpenCode Desktop plugin that expands the chat to the full window width, beyond the 1000px of the built-in **Wide** setting.
+Simple OpenCode Desktop plugin that expands the chat to the full window width, beyond the 1000px of the built-in **Wide** setting.
 
 ![Before: with the built-in Wide setting the chat stops at 1000px. After: with opencode-wide-chat it uses the full window width.](https://raw.githubusercontent.com/LorenzoServolini/opencode-wide-chat/main/docs/before-after.png)
 
@@ -30,15 +30,15 @@ The plugin changes only the **Wide** option: the chat uses all the available wid
 
 Optional. On very wide screens you can cap the chat width.
 
-In the app: **Settings → Wide Chat → Maximum chat width**, in pixels. It applies as you type. Leave it empty for no limit.
+In the app: **Settings → Wide Chat → Maximum chat width**, in pixels. Leave it empty for no limit.
 
-Or in your global `opencode.json` (`~/.config/opencode/`, or run `opencode debug paths` to find the config folder), replace `"opencode-wide-chat"` with:
+Or in your global `opencode.json` (run `opencode debug paths` to find the config folder), replace `"opencode-wide-chat"` with:
 
 ```json
 { "package": "opencode-wide-chat", "options": { "maxWidth": 1600 } }
 ```
 
-Values below 1000 have no effect. If both are set, the value in Settings wins (Settings does not change `opencode.json`).
+Values below 1000 have no effect. If both are set, the value in Settings wins.
 
 ## Compatibility
 
