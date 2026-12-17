@@ -3,7 +3,7 @@
 Simple OpenCode Desktop plugin that expands the chat to the full window width, beyond the 1000px of the built-in **Wide** setting.
 
 > [!WARNING]
-> Works with OpenCode Desktop up to 2.5.1. OpenCode 2.6.0 rewrote Desktop and replaced its plugin system, which broke every existing Desktop plugin, not just this one. Plugins have to be rewritten for the new system, but it offers no way to change the chat width, so this one can't be ported yet. OpenCode has no workaround for now. The plugin will come back as soon as OpenCode adds a way to do it.
+> Works with OpenCode Desktop up to 2.5.1. OpenCode 2.6.0 replaced the Desktop plugin system, which broke every Desktop plugin written for earlier versions, and the new system offers no way to change the chat width. The plugin will come back as soon as OpenCode adds one. If you want a wider chat, stay on 2.5.1.
 
 ![Before: with the built-in Wide setting the chat stops at 1000px. After: with opencode-wide-chat it uses the full window width.](https://raw.githubusercontent.com/LorenzoServolini/opencode-wide-chat/main/docs/before-after.png)
 
