@@ -24,4 +24,6 @@ jobs:
       - name: Check that the tag matches the package version
         run: test "v$(node -p 'require("./package.json").version')" = "$GITHUB_REF_NAME"
       - run: npm install -g npm@^11.15.0
+      - name: Render GitHub warning blocks for npm
+        run: node -e 'const fs=require("fs");const s=fs.readFileSync("README.md","utf8");fs.writeFileSync("README.md",s.replace(/^> \[!WARNING\]$/gm,"> ⚠️ **Warning**\n>"))'
       - run: npm stage publish
